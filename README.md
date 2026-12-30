@@ -48,6 +48,6 @@ npm run dev
 
 ## Repository Structure
 
-- `client/` — Vue 3 SPA, Pinia stores, design-system components, Vitest and Playwright tests.
-- `server/` — Laravel 13 REST API (`/api/v1`), policies, Reverb events, migrations, seeders, and Pest tests.
-- `docs/` — SRS, route contracts, design system tokens, and information architecture specs.
+- `client/`: Vue 3 SPA, Pinia stores, design-system components, Vitest and Playwright tests.
+- `server/`: Laravel 13 REST API (`/api/v1`), policies, Reverb events, migrations, seeders, and Pest tests.
+- `docs/`: SRS, route contracts, design system tokens, and information architecture specs.
